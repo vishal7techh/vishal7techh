@@ -1,18 +1,148 @@
-# 💫 About Me:
-# Hi, I'm Vishal Chaudhari 👋<br><br> 💻 Full Stack Developer | Java Developer<br><br>I'm a passionate **Full Stack Developer** and Computer Science graduate with a strong foundation in Java, Object-Oriented Programming, Data Structures, and Database Management.<br><br>- 🎓 B.Tech in Computer Science & Engineering | CGPA: 9.13/10<br>- 💼 Completed Full Stack Development Internship at ARP Infomatrix Pvt. Ltd.<br>- ☕ Skilled in Java, Spring Boot, Hibernate, REST APIs, and MySQL.<br>- 🌐 Experienced in building full-stack web applications and Android applications.<br>- 🚀 Developed projects like Hospital Management System, Cafora (QR-Based Food Ordering SaaS), Sanraksha Smart SOS, and ATM Simulator.<br>- ☁️ Exploring AWS, Docker, Microservices, and CI/CD.<br>- 🎯 Currently looking for opportunities to grow as a Full Stack / Java Developer.<br><br> 🛠️ Tech Stack<br>**Languages:** Java, C, C++, JavaScript, HTML, CSS<br><br>**Backend:** Spring Boot, Hibernate, REST APIs, Microservices<br><br>**Database:** MySQL<br><br>**Tools & Platforms:** Git, GitHub, IntelliJ IDEA, VS Code, Postman, Android Studio, AWS, Docker, Linux<br><br> 🚀 Featured Projects<br>- **Hospital Management System** – Full-stack application with role-based access, appointment scheduling, notifications, and billing.<br>- **Cafora** – Multi-cafe QR-based food ordering SaaS platform.<br>- **Sanraksha Smart SOS** – Android safety application with GPS-based emergency alerts and offline SMS.<br>- **ATM Simulator** – Banking application with account management and secure transaction tracking.<br><br> 📫 Connect With Me<br>- 📧 Email: vishalchaudhari742004@gmail.com<br>- 💼 LinkedIn: [Vishal Chaudhari](https://linkedin.com/in/vishalchaudhari74)<br>- 🐙 GitHub: [@vishal7techh](https://github.com/vishal7techh)<br><br>---<br><br>⭐ *Always eager to learn, build, explore, and turn ideas into real-world applications.*
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0d1117,50:5b3df5,100:22d3ee&text=Vishal%20Chaudhari&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Java%20Developer&descAlignY=58&descSize=18" alt="Vishal Chaudhari - Full Stack Developer banner" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/@vishal_chaudhari_74) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@VISHAL VIJAYKUMAR CHAUDHARI) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vishalchaudhari742004@gmail.com) 
+<a href="https://github.com/vishal7techh">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=Building+scalable+web+applications;Java+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+TypeScript;Turning+ideas+into+real-world+products" alt="Typing animation: Building scalable web applications, Java, Spring Boot, React, TypeScript" />
+</a>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=for-the-badge&logo=Gradle&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=vishal7techh&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=vishal7techh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=vishal7techh&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<br/>
 
----
-[![](https://komarev.com/ghpvc/?username=vishal7techh&icon=0&color=0)](https://visitcount.itsvg.in)
+<a href="https://linkedin.com/in/vishalchaudhari74"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:vishalchaudhari742004@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://github.com/vishal7techh?tab=followers"><img src="https://img.shields.io/github/followers/vishal7techh?style=for-the-badge&logo=github&label=Followers&color=22d3ee&labelColor=0d1117" alt="GitHub followers" /></a>
+<img src="https://komarev.com/ghpvc/?username=vishal7techh&label=Profile%20views&style=for-the-badge&color=5b3df5&labelColor=0d1117" alt="Profile views counter" />
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+<br/>
+
+## About Me
+
+I'm a Full Stack Developer and Computer Science graduate with a strong foundation in **Java, Object-Oriented Programming, Data Structures, and Database Management**. I enjoy building scalable, responsive, user-friendly web and Android applications that solve real-world problems.
+
+- 🎓 **B.Tech, Computer Science & Engineering** (2022–2026) · CGPA **9.13 / 10**
+- 💼 Completed a **Full Stack Development Internship** at ARP Infomatrix Pvt. Ltd.
+- ☕ Skilled in **Java, Spring Boot, Hibernate, REST APIs and MySQL**
+- 🌐 Experienced in full-stack web apps and Android applications
+- 🔭 Exploring **AWS, Docker, Microservices and CI/CD**
+- 🎯 **Looking for opportunities** to grow as a Full Stack / Java Developer
+
+<br/>
+
+## Technical Skills
+
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,c,cpp,js,ts,kotlin&theme=dark" alt="Java, C, C++, JavaScript, TypeScript, Kotlin" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,ts,bootstrap,tailwind,vite,nextjs&theme=dark" alt="HTML5, CSS3, React, TypeScript, Bootstrap, Tailwind CSS, Vite, Next.js" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=java,spring,hibernate,nodejs,maven,gradle&theme=dark" alt="Java, Spring Boot, Hibernate, Node.js, Maven, Gradle" /> |
+| **Databases & BaaS** | <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,supabase,firebase&theme=dark" alt="MySQL, PostgreSQL, MongoDB, Supabase, Firebase" /> |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions&theme=dark" alt="AWS, Docker, Linux, GitHub Actions" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,postman,netbeans,eclipse&theme=dark" alt="Git, GitHub, VS Code, IntelliJ IDEA, Android Studio, Postman, NetBeans, Eclipse" /> |
+
+<sub>Also working with: REST APIs · Microservices · JWT</sub>
+
+<br/>
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ Cafora</h3>
+      <sub><b>Multi-Cafe QR Ordering SaaS</b></sub>
+      <p>QR-based food ordering platform with dynamic menu management, table-wise ordering, kitchen operations, multi-role access, loyalty rewards, order tracking and sales reporting.</p>
+      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
+      <br/><br/>
+      <a href="https://github.com/vishal7techh?tab=repositories">Browse repositories →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏥 Hospital Management System</h3>
+      <sub><b>Full-stack healthcare application</b></sub>
+      <p>Role-based access for Admin, Doctor, Receptionist and Patient, with appointment scheduling, notifications and billing.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+      <br/><br/>
+      <a href="https://github.com/vishal7techh/HMS">View repository →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚨 Sanraksha Smart SOS</h3>
+      <sub><b>Android safety application</b></sub>
+      <p>GPS-based emergency alerts with offline SMS support.</p>
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      <br/><br/>
+      <a href="https://github.com/vishal7techh/Sanraksha">View repository →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏧 ATM Simulator</h3>
+      <sub><b>Banking application</b></sub>
+      <p>Account management with secure transaction tracking.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+      <br/><br/>
+      <a href="https://github.com/vishal7techh?tab=repositories">Browse repositories →</a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vishal7techh&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=c9d1d9&count_private=true&include_all_commits=true" alt="GitHub stats card" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vishal7techh&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages" />
+
+<img src="https://streak-stats.demolab.com/?user=vishal7techh&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=a371f7&currStreakLabel=58a6ff" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishal7techh&bg_color=0d1117&color=58a6ff&line=5b3df5&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
+
+</div>
+
+<br/>
+
+## Currently Learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Advanced%20Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Advanced Java" />
+<img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/DSA-5b3df5?style=for-the-badge&logo=leetcode&logoColor=white" alt="Data Structures and Algorithms" />
+<img src="https://img.shields.io/badge/Full%20Stack-0d1117?style=for-the-badge&logo=react&logoColor=61DAFB" alt="Full Stack Development" />
+<img src="https://img.shields.io/badge/Cloud%20Computing-0ea5e9?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud Computing" />
+<img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/System%20Design-22d3ee?style=for-the-badge&logo=diagramsdotnet&logoColor=white" alt="System Design" />
+
+</div>
+
+<br/>
+
+## Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/vishal7techh"><img src="https://img.shields.io/badge/GitHub-vishal7techh-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://linkedin.com/in/vishalchaudhari74"><img src="https://img.shields.io/badge/LinkedIn-Vishal%20Chaudhari-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:vishalchaudhari742004@gmail.com"><img src="https://img.shields.io/badge/Email-vishalchaudhari742004-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://instagram.com/vishal_chaudhari_74"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+
+<br/><br/>
+
+> *"First, solve the problem. Then, write the code."* — John Johnson
+
+<br/>
+
+<sub>Always eager to learn, build, explore, and turn ideas into real-world applications.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:22d3ee,50:5b3df5,100:0d1117&section=footer" alt="Footer wave" />
+
+</div>
