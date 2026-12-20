@@ -103,7 +103,7 @@ I'm a Full Stack Developer and Computer Science graduate with a strong foundatio
 
 <img src="https://streak-stats.demolab.com/?user=vishal7techh&theme=dark&hide_border=true&background=0d1117&ring=58a6ff&fire=a371f7&currStreakLabel=58a6ff" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vishal7techh&bg_color=0d1117&color=58a6ff&line=5b3df5&point=22d3ee&area=true&hide_border=true" alt="Contribution activity graph" />
+<img width="95%" src="https://ghchart.rshah.org/5b3df5/vishal7techh" alt="Contribution activity heatmap" />
 
 </div>
 
